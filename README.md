@@ -1,4 +1,4 @@
-# Lala-Land Event Check-In System 🎟️
+# Event Check-In System 🎟️
 
 A production-ready event check-in system built with **PHP, MySQL, and JavaScript**, designed to handle thousands of tickets efficiently.
 
